@@ -1,0 +1,700 @@
+2026-12-18T16:47:20.047939566Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:47:20.047942396Z file) currently being used. This might be because it either has never
+2026-12-18T16:47:20.047945227Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:47:20.047948027Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:47:20.047951397Z due to server errors).
+2026-12-18T16:47:20.047954167Z 
+2026-12-18T16:47:20.047958408Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:47:20.047961268Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:47:20.047964228Z if the issue is temporary or permanent.
+2026-12-18T16:47:20.047966918Z 
+2026-12-18T16:47:20.048033953Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:47:40.047894291Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T16:47:40.047940694Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T16:47:40.127936904Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T16:47:40.127954225Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T16:47:40.127958515Z Traceback (most recent call last):
+2026-12-18T16:47:40.127962485Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:47:40.127965716Z     await client.connect()
+2026-12-18T16:47:40.127969326Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:47:40.127972266Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:47:40.127989697Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:47:40.127992307Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:47:40.127995428Z file) currently being used. This might be because it either has never
+2026-12-18T16:47:40.127997778Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:47:40.128000088Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:47:40.128003068Z due to server errors).
+2026-12-18T16:47:40.128005308Z 
+2026-12-18T16:47:40.128007659Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:47:40.128010109Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:47:40.128012449Z if the issue is temporary or permanent.
+2026-12-18T16:47:40.128014619Z 
+2026-12-18T16:47:40.128023129Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:49:12.048188312Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T16:49:12.048223984Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T16:49:12.048229835Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T16:49:12.048234855Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T16:49:12.048239125Z Traceback (most recent call last):
+2026-12-18T16:49:12.048242945Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:49:12.048247716Z     await client.connect()
+2026-12-18T16:49:12.048251596Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:49:12.048255356Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:49:12.048259006Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:49:12.048262677Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:49:12.048266467Z file) currently being used. This might be because it either has never
+2026-12-18T16:49:12.048270177Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:49:12.048276187Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:49:12.048280578Z due to server errors).
+2026-12-18T16:49:12.048284298Z 
+2026-12-18T16:49:12.048288328Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:49:12.048292069Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:49:12.048296009Z if the issue is temporary or permanent.
+2026-12-18T16:49:12.048299559Z 
+2026-12-18T16:49:12.051690019Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:49:32.050669849Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T16:49:32.051347765Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T16:49:32.131157111Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T16:49:32.131190304Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T16:49:32.131213115Z Traceback (most recent call last):
+2026-12-18T16:49:32.131217775Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:49:32.131221286Z     await client.connect()
+2026-12-18T16:49:32.131225166Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:49:32.131228496Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:49:32.131231827Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:49:32.131235337Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:49:32.131238487Z file) currently being used. This might be because it either has never
+2026-12-18T16:49:32.131241397Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:49:32.131244457Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:49:32.131248208Z due to server errors).
+2026-12-18T16:49:32.131251168Z 
+2026-12-18T16:49:32.131254238Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:49:32.131257698Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:49:32.131260529Z if the issue is temporary or permanent.
+2026-12-18T16:49:32.131263359Z 
+2026-12-18T16:49:32.13128122Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:50:16.535192276Z INFO:     3.212.128.62:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T16:51:04.041240222Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T16:51:04.041288185Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T16:51:04.04135883Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T16:51:04.042401741Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T16:51:04.042413682Z Traceback (most recent call last):
+2026-12-18T16:51:04.042419372Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:51:04.042425152Z     await client.connect()
+2026-12-18T16:51:04.042430763Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:51:04.042436483Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:51:04.042441833Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:51:04.042447604Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:51:04.042452974Z file) currently being used. This might be because it either has never
+2026-12-18T16:51:04.042456494Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:51:04.042460125Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:51:04.042464305Z due to server errors).
+2026-12-18T16:51:04.042467885Z 
+2026-12-18T16:51:04.042471455Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:51:04.042474916Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:51:04.042478386Z if the issue is temporary or permanent.
+2026-12-18T16:51:04.042481806Z 
+2026-12-18T16:51:04.04253527Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:51:24.042841333Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T16:51:24.042875395Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T16:51:24.124501267Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T16:51:24.12453873Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T16:51:24.12454534Z Traceback (most recent call last):
+2026-12-18T16:51:24.12455029Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:51:24.124555621Z     await client.connect()
+2026-12-18T16:51:24.124560591Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:51:24.124564491Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:51:24.124568792Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:51:24.124573232Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:51:24.124577092Z file) currently being used. This might be because it either has never
+2026-12-18T16:51:24.124580783Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:51:24.124584823Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:51:24.124589653Z due to server errors).
+2026-12-18T16:51:24.124593383Z 
+2026-12-18T16:51:24.124597404Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:51:24.124601404Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:51:24.124605414Z if the issue is temporary or permanent.
+2026-12-18T16:51:24.124609094Z 
+2026-12-18T16:51:24.124629996Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:52:56.045672865Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T16:52:56.046175399Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T16:52:56.046235743Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T16:52:56.047267613Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T16:52:56.047281325Z Traceback (most recent call last):
+2026-12-18T16:52:56.047286185Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:52:56.047291185Z     await client.connect()
+2026-12-18T16:52:56.047296195Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:52:56.047300846Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:52:56.047305216Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:52:56.047309607Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:52:56.047314577Z file) currently being used. This might be because it either has never
+2026-12-18T16:52:56.047319277Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:52:56.047331188Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:52:56.047335578Z due to server errors).
+2026-12-18T16:52:56.047338288Z 
+2026-12-18T16:52:56.047341349Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:52:56.047344579Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:52:56.047347479Z if the issue is temporary or permanent.
+2026-12-18T16:52:56.047350089Z 
+2026-12-18T16:52:56.047468237Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:53:08.205396693Z INFO:     213.180.203.27:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+2026-12-18T16:53:09.394912781Z INFO:     95.108.213.212:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T16:53:16.04781069Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T16:53:16.047938019Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T16:53:16.12750327Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T16:53:16.127527622Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T16:53:16.127533252Z Traceback (most recent call last):
+2026-12-18T16:53:16.127538773Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:53:16.127543333Z     await client.connect()
+2026-12-18T16:53:16.127548263Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:53:16.127552394Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:53:16.127556824Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:53:16.127560754Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:53:16.127564925Z file) currently being used. This might be because it either has never
+2026-12-18T16:53:16.127568925Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:53:16.127573245Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:53:16.127578225Z due to server errors).
+2026-12-18T16:53:16.127581946Z 
+2026-12-18T16:53:16.127586196Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:53:16.127590256Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:53:16.127594607Z if the issue is temporary or permanent.
+2026-12-18T16:53:16.127598817Z 
+2026-12-18T16:53:16.127603637Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:54:48.043933385Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T16:54:48.050087244Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T16:54:48.050131567Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T16:54:48.050138037Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T16:54:48.050142368Z Traceback (most recent call last):
+2026-12-18T16:54:48.050153218Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:54:48.050155928Z     await client.connect()
+2026-12-18T16:54:48.050157969Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:54:48.050159889Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:54:48.050161799Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:54:48.050163719Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:54:48.050165679Z file) currently being used. This might be because it either has never
+2026-12-18T16:54:48.050167599Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:54:48.0501694Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:54:48.05017196Z due to server errors).
+2026-12-18T16:54:48.05017373Z 
+2026-12-18T16:54:48.05017562Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:54:48.05017752Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:54:48.05017967Z if the issue is temporary or permanent.
+2026-12-18T16:54:48.0501815Z 
+2026-12-18T16:54:48.05018347Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:55:08.044986057Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T16:55:08.045317589Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T16:55:08.126699482Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T16:55:08.126731644Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T16:55:08.126737574Z Traceback (most recent call last):
+2026-12-18T16:55:08.126742854Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:55:08.126747555Z     await client.connect()
+2026-12-18T16:55:08.126752215Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:55:08.126756526Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:55:08.126760966Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:55:08.126765486Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:55:08.126769776Z file) currently being used. This might be because it either has never
+2026-12-18T16:55:08.126774187Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:55:08.126778477Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:55:08.126783117Z due to server errors).
+2026-12-18T16:55:08.126787017Z 
+2026-12-18T16:55:08.126791218Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:55:08.126795208Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:55:08.126799478Z if the issue is temporary or permanent.
+2026-12-18T16:55:08.126803619Z 
+2026-12-18T16:55:08.126808529Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:55:20.629303988Z INFO:     5.161.215.244:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T16:56:40.045752611Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T16:56:40.04691399Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T16:56:40.046929491Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T16:56:40.046935392Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T16:56:40.046940262Z Traceback (most recent call last):
+2026-12-18T16:56:40.046944312Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:56:40.046949363Z     await client.connect()
+2026-12-18T16:56:40.046953363Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:56:40.046957284Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:56:40.046960864Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:56:40.046965224Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:56:40.046969404Z file) currently being used. This might be because it either has never
+2026-12-18T16:56:40.046973605Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:56:40.046977805Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:56:40.046982615Z due to server errors).
+2026-12-18T16:56:40.046986255Z 
+2026-12-18T16:56:40.046990256Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:56:40.046994366Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:56:40.046998356Z if the issue is temporary or permanent.
+2026-12-18T16:56:40.047001947Z 
+2026-12-18T16:56:40.047016177Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:57:00.047367798Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T16:57:00.047532669Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T16:57:00.134716609Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T16:57:00.134742311Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T16:57:00.134747371Z Traceback (most recent call last):
+2026-12-18T16:57:00.134751971Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:57:00.134755242Z     await client.connect()
+2026-12-18T16:57:00.134758712Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:57:00.134761602Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:57:00.134765822Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:57:00.134769483Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:57:00.134773143Z file) currently being used. This might be because it either has never
+2026-12-18T16:57:00.134786754Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:57:00.134791004Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:57:00.134794354Z due to server errors).
+2026-12-18T16:57:00.134796634Z 
+2026-12-18T16:57:00.134799085Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:57:00.134801515Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:57:00.134804005Z if the issue is temporary or permanent.
+2026-12-18T16:57:00.134806265Z 
+2026-12-18T16:57:00.134816306Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:58:32.048280719Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T16:58:32.049007929Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T16:58:32.04902155Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T16:58:32.04946624Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T16:58:32.049479851Z Traceback (most recent call last):
+2026-12-18T16:58:32.049483311Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:58:32.049487091Z     await client.connect()
+2026-12-18T16:58:32.049490622Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:58:32.049493722Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:58:32.049499442Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:58:32.049502573Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:58:32.049505373Z file) currently being used. This might be because it either has never
+2026-12-18T16:58:32.049508423Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:58:32.049511203Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:58:32.049514633Z due to server errors).
+2026-12-18T16:58:32.049517414Z 
+2026-12-18T16:58:32.049520404Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:58:32.049523264Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:58:32.049526184Z if the issue is temporary or permanent.
+2026-12-18T16:58:32.049528894Z 
+2026-12-18T16:58:32.049623191Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T16:58:52.050047182Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T16:58:52.050340393Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T16:58:52.130697091Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T16:58:52.130728414Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T16:58:52.130734294Z Traceback (most recent call last):
+2026-12-18T16:58:52.130739064Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T16:58:52.130757705Z     await client.connect()
+2026-12-18T16:58:52.130763176Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T16:58:52.130765916Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T16:58:52.130769057Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T16:58:52.130771907Z The server claims it doesn't know about the authorization key (session
+2026-12-18T16:58:52.130774577Z file) currently being used. This might be because it either has never
+2026-12-18T16:58:52.130777577Z seen this authorization key, or it used to know about the authorization
+2026-12-18T16:58:52.130780357Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T16:58:52.130783607Z due to server errors).
+2026-12-18T16:58:52.130786068Z 
+2026-12-18T16:58:52.130788648Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T16:58:52.130791378Z again. This is not done automatically because it is not possible to know
+2026-12-18T16:58:52.130794068Z if the issue is temporary or permanent.
+2026-12-18T16:58:52.130796579Z 
+2026-12-18T16:58:52.130834151Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:00:23.676456239Z INFO:     178.156.189.113:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T17:00:24.045782255Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:00:24.045814417Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:00:24.045903603Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:00:24.046912092Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:00:24.046926543Z Traceback (most recent call last):
+2026-12-18T17:00:24.046930973Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:00:24.046935703Z     await client.connect()
+2026-12-18T17:00:24.046940714Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:00:24.046945334Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:00:24.046949304Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:00:24.046953315Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:00:24.046957175Z file) currently being used. This might be because it either has never
+2026-12-18T17:00:24.046961175Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:00:24.046965065Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:00:24.046969636Z due to server errors).
+2026-12-18T17:00:24.046973346Z 
+2026-12-18T17:00:24.046977456Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:00:24.046981637Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:00:24.046986147Z if the issue is temporary or permanent.
+2026-12-18T17:00:24.046990177Z 
+2026-12-18T17:00:24.047002758Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:00:44.046985411Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:00:44.047626224Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:00:44.127818508Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:00:44.12785154Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:00:44.12785688Z Traceback (most recent call last):
+2026-12-18T17:00:44.127860931Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:00:44.127864171Z     await client.connect()
+2026-12-18T17:00:44.127867951Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:00:44.127869961Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:00:44.127871912Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:00:44.127873822Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:00:44.127876342Z file) currently being used. This might be because it either has never
+2026-12-18T17:00:44.127879422Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:00:44.127882692Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:00:44.127887493Z due to server errors).
+2026-12-18T17:00:44.127890413Z 
+2026-12-18T17:00:44.127893263Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:00:44.127896133Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:00:44.127899283Z if the issue is temporary or permanent.
+2026-12-18T17:00:44.127901854Z 
+2026-12-18T17:00:44.127913964Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:02:16.045465458Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:02:16.045690703Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:02:16.045700544Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:02:16.046651819Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:02:16.04666407Z Traceback (most recent call last):
+2026-12-18T17:02:16.04666951Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:02:16.046674481Z     await client.connect()
+2026-12-18T17:02:16.046679551Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:02:16.046683151Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:02:16.046686022Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:02:16.046689082Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:02:16.046692052Z file) currently being used. This might be because it either has never
+2026-12-18T17:02:16.046694852Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:02:16.046697652Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:02:16.046700872Z due to server errors).
+2026-12-18T17:02:16.046703613Z 
+2026-12-18T17:02:16.046706433Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:02:16.046722414Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:02:16.046725584Z if the issue is temporary or permanent.
+2026-12-18T17:02:16.046728524Z 
+2026-12-18T17:02:16.046732355Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:02:36.047266128Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:02:36.047302541Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:02:36.126438743Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:02:36.126465685Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:02:36.126472476Z Traceback (most recent call last):
+2026-12-18T17:02:36.126477126Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:02:36.126482336Z     await client.connect()
+2026-12-18T17:02:36.126487557Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:02:36.126491797Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:02:36.126496067Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:02:36.126499828Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:02:36.126504188Z file) currently being used. This might be because it either has never
+2026-12-18T17:02:36.126508208Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:02:36.126512058Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:02:36.126516749Z due to server errors).
+2026-12-18T17:02:36.126520969Z 
+2026-12-18T17:02:36.126525369Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:02:36.126529759Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:02:36.12653383Z if the issue is temporary or permanent.
+2026-12-18T17:02:36.12653801Z 
+2026-12-18T17:02:36.12654326Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:04:08.041190988Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:04:08.041274774Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:04:08.041282564Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:04:08.041308086Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:04:08.041314006Z Traceback (most recent call last):
+2026-12-18T17:04:08.041318206Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:04:08.041322807Z     await client.connect()
+2026-12-18T17:04:08.041326917Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:04:08.041331337Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:04:08.041400042Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:04:08.041418653Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:04:08.041421964Z file) currently being used. This might be because it either has never
+2026-12-18T17:04:08.041424544Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:04:08.041427124Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:04:08.041430564Z due to server errors).
+2026-12-18T17:04:08.041433204Z 
+2026-12-18T17:04:08.041435974Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:04:08.041460166Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:04:08.041463586Z if the issue is temporary or permanent.
+2026-12-18T17:04:08.041465907Z 
+2026-12-18T17:04:08.041480457Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:04:28.041894162Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:04:28.042232345Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:04:28.122570379Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:04:28.122605091Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:04:28.122611302Z Traceback (most recent call last):
+2026-12-18T17:04:28.122615082Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:04:28.122618632Z     await client.connect()
+2026-12-18T17:04:28.122622832Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:04:28.122625712Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:04:28.122628493Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:04:28.122631303Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:04:28.122634163Z file) currently being used. This might be because it either has never
+2026-12-18T17:04:28.122637023Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:04:28.122639813Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:04:28.122644424Z due to server errors).
+2026-12-18T17:04:28.122648144Z 
+2026-12-18T17:04:28.122653084Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:04:28.122657395Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:04:28.122661545Z if the issue is temporary or permanent.
+2026-12-18T17:04:28.122665695Z 
+2026-12-18T17:04:28.122687127Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:05:27.786152305Z INFO:     178.156.184.20:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T17:06:00.040834658Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:06:00.040877691Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:06:00.040957227Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:06:00.041784053Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:06:00.041792064Z Traceback (most recent call last):
+2026-12-18T17:06:00.041794413Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:06:00.041796794Z     await client.connect()
+2026-12-18T17:06:00.041798874Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:06:00.041800994Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:06:00.041802974Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:06:00.041804984Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:06:00.041806925Z file) currently being used. This might be because it either has never
+2026-12-18T17:06:00.041808905Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:06:00.041810695Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:06:00.041813185Z due to server errors).
+2026-12-18T17:06:00.041814975Z 
+2026-12-18T17:06:00.041816885Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:06:00.041818735Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:06:00.041820625Z if the issue is temporary or permanent.
+2026-12-18T17:06:00.041822386Z 
+2026-12-18T17:06:00.041877679Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:06:20.041755158Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:06:20.041858375Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:06:20.122270126Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:06:20.122290567Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:06:20.122295598Z Traceback (most recent call last):
+2026-12-18T17:06:20.122300168Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:06:20.122304568Z     await client.connect()
+2026-12-18T17:06:20.122309449Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:06:20.122313459Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:06:20.122319399Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:06:20.12232366Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:06:20.12232797Z file) currently being used. This might be because it either has never
+2026-12-18T17:06:20.12233222Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:06:20.12233633Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:06:20.122340701Z due to server errors).
+2026-12-18T17:06:20.122344561Z 
+2026-12-18T17:06:20.122348681Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:06:20.122352992Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:06:20.122366123Z if the issue is temporary or permanent.
+2026-12-18T17:06:20.122368993Z 
+2026-12-18T17:06:20.122372953Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:07:52.043828949Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:07:52.043858811Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:07:52.043939827Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:07:52.044880391Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:07:52.044895213Z Traceback (most recent call last):
+2026-12-18T17:07:52.044899693Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:07:52.044904513Z     await client.connect()
+2026-12-18T17:07:52.044908783Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:07:52.044912764Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:07:52.044916564Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:07:52.044920374Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:07:52.044924144Z file) currently being used. This might be because it either has never
+2026-12-18T17:07:52.044928035Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:07:52.044931775Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:07:52.044936105Z due to server errors).
+2026-12-18T17:07:52.044939585Z 
+2026-12-18T17:07:52.044944036Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:07:52.044947876Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:07:52.044951776Z if the issue is temporary or permanent.
+2026-12-18T17:07:52.044955366Z 
+2026-12-18T17:07:52.045019781Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:08:12.045175288Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:08:12.04520554Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:08:12.127322128Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:08:12.12734266Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:08:12.12734821Z Traceback (most recent call last):
+2026-12-18T17:08:12.12735503Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:08:12.127405924Z     await client.connect()
+2026-12-18T17:08:12.127412714Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:08:12.127416665Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:08:12.127420735Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:08:12.127424645Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:08:12.127441426Z file) currently being used. This might be because it either has never
+2026-12-18T17:08:12.127444147Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:08:12.127446567Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:08:12.127449667Z due to server errors).
+2026-12-18T17:08:12.127451967Z 
+2026-12-18T17:08:12.127454477Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:08:12.127457457Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:08:12.127460138Z if the issue is temporary or permanent.
+2026-12-18T17:08:12.127462238Z 
+2026-12-18T17:08:12.129093689Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:09:44.170710876Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:09:44.181840925Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:09:44.191813675Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:09:44.227424514Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:09:44.227444086Z Traceback (most recent call last):
+2026-12-18T17:09:44.227448676Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:09:44.227453336Z     await client.connect()
+2026-12-18T17:09:44.227457817Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:09:44.227461677Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:09:44.227465657Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:09:44.227469328Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:09:44.227473078Z file) currently being used. This might be because it either has never
+2026-12-18T17:09:44.227476958Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:09:44.227480838Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:09:44.227485099Z due to server errors).
+2026-12-18T17:09:44.227488759Z 
+2026-12-18T17:09:44.227492529Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:09:44.22749649Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:09:44.22750037Z if the issue is temporary or permanent.
+2026-12-18T17:09:44.22750398Z 
+2026-12-18T17:09:44.231204663Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:10:04.22731816Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:10:04.227418416Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:10:04.316349907Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:10:04.316373778Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:10:04.316381389Z Traceback (most recent call last):
+2026-12-18T17:10:04.316406821Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:10:04.316411571Z     await client.connect()
+2026-12-18T17:10:04.316415881Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:10:04.316419411Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:10:04.316422772Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:10:04.316426382Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:10:04.316430242Z file) currently being used. This might be because it either has never
+2026-12-18T17:10:04.316434503Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:10:04.316438013Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:10:04.316442553Z due to server errors).
+2026-12-18T17:10:04.316446313Z 
+2026-12-18T17:10:04.316449873Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:10:04.316453374Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:10:04.316457184Z if the issue is temporary or permanent.
+2026-12-18T17:10:04.316460884Z 
+2026-12-18T17:10:04.316498827Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:10:32.709124598Z INFO:     178.156.189.249:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T17:11:36.044338614Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:11:36.044968437Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:11:36.044983338Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:11:36.045298119Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:11:36.04530973Z Traceback (most recent call last):
+2026-12-18T17:11:36.04531277Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:11:36.04531607Z     await client.connect()
+2026-12-18T17:11:36.04531946Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:11:36.045322271Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:11:36.045325081Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:11:36.045328111Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:11:36.045330941Z file) currently being used. This might be because it either has never
+2026-12-18T17:11:36.045333812Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:11:36.045336572Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:11:36.045339842Z due to server errors).
+2026-12-18T17:11:36.045342572Z 
+2026-12-18T17:11:36.045345402Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:11:36.045348153Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:11:36.045351023Z if the issue is temporary or permanent.
+2026-12-18T17:11:36.045354443Z 
+2026-12-18T17:11:36.045419958Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:11:56.046552637Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:11:56.047096474Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:11:56.137486791Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:11:56.137510982Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:11:56.137515203Z Traceback (most recent call last):
+2026-12-18T17:11:56.137518473Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:11:56.137546415Z     await client.connect()
+2026-12-18T17:11:56.137550525Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:11:56.137553165Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:11:56.137555815Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:11:56.137558315Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:11:56.137560806Z file) currently being used. This might be because it either has never
+2026-12-18T17:11:56.137563386Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:11:56.137565816Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:11:56.137568896Z due to server errors).
+2026-12-18T17:11:56.137571276Z 
+2026-12-18T17:11:56.137573787Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:11:56.137576397Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:11:56.137578897Z if the issue is temporary or permanent.
+2026-12-18T17:11:56.137581287Z 
+2026-12-18T17:11:56.137591948Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:13:28.053150646Z WARNING:telethon.network.connection.connection:Server closed the connection: 0 bytes read on a total of 8 expected bytes
+2026-12-18T17:13:28.053173918Z INFO:telethon.network.mtprotosender:Server does not know about the current auth key; the session may need to be recreated
+2026-12-18T17:13:28.053179508Z INFO:telethon.network.mtprotosender:Disconnecting from 149.154.175.59:443/TcpFull...
+2026-12-18T17:13:28.053384612Z ERROR:telegram-online:Telegram connection failed; retrying in 20 seconds.
+2026-12-18T17:13:28.053392053Z Traceback (most recent call last):
+2026-12-18T17:13:28.053396373Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:13:28.053400733Z     await client.connect()
+2026-12-18T17:13:28.053405754Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:13:28.053409994Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:13:28.053414384Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:13:28.053418335Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:13:28.053422275Z file) currently being used. This might be because it either has never
+2026-12-18T17:13:28.053426205Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:13:28.053430325Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:13:28.053435126Z due to server errors).
+2026-12-18T17:13:28.053438646Z 
+2026-12-18T17:13:28.053442366Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:13:28.053457377Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:13:28.053460018Z if the issue is temporary or permanent.
+2026-12-18T17:13:28.053462238Z 
+2026-12-18T17:13:28.053599297Z INFO:telethon.network.mtprotosender:Disconnection from 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:13:48.053695989Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:13:48.05443879Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:13:48.134854424Z ERROR:asyncio:Future exception was never retrieved
+2026-12-18T17:13:48.134871995Z future: <Future finished exception=AuthKeyNotFound("\nThe server claims it doesn't know about the authorization key (session\nfile) currently being used. This might be because it either has never\nseen this authorization key, or it used to know about the authorization\nkey but has forgotten it, either temporarily or permanently (possibly\ndue to server errors).\n\nIf the issue persists, you may need to recreate the session file and login\nagain. This is not done automatically because it is not possible to know\nif the issue is temporary or permanent.\n")>
+2026-12-18T17:13:48.134877945Z Traceback (most recent call last):
+2026-12-18T17:13:48.134883516Z   File "/opt/render/project/src/main.py", line 38, in telegram_connection_loop
+2026-12-18T17:13:48.134889016Z     await client.connect()
+2026-12-18T17:13:48.134896357Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/client/telegrambaseclient.py", line 611, in connect
+2026-12-18T17:13:48.134901437Z     await self._sender.send(functions.InvokeWithLayerRequest(LAYER, req))
+2026-12-18T17:13:48.134906117Z telethon.errors.common.AuthKeyNotFound: 
+2026-12-18T17:13:48.134910578Z The server claims it doesn't know about the authorization key (session
+2026-12-18T17:13:48.134915558Z file) currently being used. This might be because it either has never
+2026-12-18T17:13:48.134920328Z seen this authorization key, or it used to know about the authorization
+2026-12-18T17:13:48.134924679Z key but has forgotten it, either temporarily or permanently (possibly
+2026-12-18T17:13:48.134929279Z due to server errors).
+2026-12-18T17:13:48.134932829Z 
+2026-12-18T17:13:48.134936669Z If the issue persists, you may need to recreate the session file and login
+2026-12-18T17:13:48.13494042Z again. This is not done automatically because it is not possible to know
+2026-12-18T17:13:48.13494422Z if the issue is temporary or permanent.
+2026-12-18T17:13:48.1349478Z 
+2026-12-18T17:13:48.135550481Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:13:59.747332686Z ==> Deploying...
+2026-12-18T17:13:59.814780604Z ==> Setting WEB_CONCURRENCY=1 by default, based on available CPUs in the instance
+2026-12-18T17:14:04.472073596Z ==> Running 'uvicorn main:app --host 0.0.0.0 --port $PORT'
+2026-12-18T17:14:14.26426358Z INFO:     Started server process [48]
+2026-12-18T17:14:14.264289392Z INFO:     Waiting for application startup.
+2026-12-18T17:14:14.268298137Z ERROR:telegram-online:Could not initialize Telegram client.
+2026-12-18T17:14:14.268310198Z Traceback (most recent call last):
+2026-12-18T17:14:14.268314638Z   File "/opt/render/project/src/main.py", line 29, in telegram_connection_loop
+2026-12-18T17:14:14.268319099Z     client = TelegramClient(StringSession(session_string), int(api_id), api_hash)
+2026-12-18T17:14:14.268321879Z                             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+2026-12-18T17:14:14.268326489Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/sessions/string.py", line 38, in __init__
+2026-12-18T17:14:14.268329839Z     _STRUCT_PREFORMAT.format(ip_len), StringSession.decode(string))
+2026-12-18T17:14:14.26833293Z                                       ~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+2026-12-18T17:14:14.2683363Z   File "/opt/render/project/src/.venv/lib/python3.14/site-packages/telethon/sessions/string.py", line 50, in decode
+2026-12-18T17:14:14.26833947Z     return base64.urlsafe_b64decode(x)
+2026-12-18T17:14:14.26834252Z            ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+2026-12-18T17:14:14.268346171Z   File "/opt/render/project/python/Python-3.14.10/lib/python3.14/base64.py", line 131, in urlsafe_b64decode
+2026-12-18T17:14:14.268350061Z     return b64decode(s)
+2026-12-18T17:14:14.268353131Z   File "/opt/render/project/python/Python-3.14.10/lib/python3.14/base64.py", line 85, in b64decode
+2026-12-18T17:14:14.268356191Z     return binascii.a2b_base64(s, strict_mode=validate)
+2026-12-18T17:14:14.268358901Z            ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-18T17:14:14.268361932Z binascii.Error: Invalid base64-encoded string: number of data characters (57) cannot be 1 more than a multiple of 4
+2026-12-18T17:14:14.268371712Z INFO:     Application startup complete.
+2026-12-18T17:14:14.366876845Z INFO:     Uvicorn running on http://0.0.0.0:10000 (Press CTRL+C to quit)
+2026-12-18T17:14:14.860273562Z INFO:     Application shutdown complete.
+2026-12-18T17:14:14.860282693Z INFO:     Finished server process [48]
+2026-12-18T17:14:15.334316161Z INFO:     127.0.0.1:39460 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T17:14:15.369569971Z ==> Your service is live 🎉
+2026-12-18T17:14:15.4898949Z INFO:     34.82.84.118:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:14:15.53650192Z ==> 
+2026-12-18T17:14:15.541129396Z ==> ///////////////////////////////////////////////////////////
+2026-12-18T17:14:15.544989263Z ==> 
+2026-12-18T17:14:15.551475024Z ==> Available at your primary URL https://telegram-online-24-7.onrender.com
+2026-12-18T17:14:15.556142632Z ==> 
+2026-12-18T17:14:15.560096824Z ==> ///////////////////////////////////////////////////////////
+2026-12-18T17:14:23.208366477Z INFO:     192.88.180.113:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+2026-12-18T17:14:24.195215101Z INFO:     192.88.180.113:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:14:26.196762546Z INFO:     192.88.180.113:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:14:27.80646383Z INFO:     192.88.180.113:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:14:29.637223818Z INFO:     192.88.180.113:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:14:31.43117563Z INFO:     192.88.180.113:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:14:34.06028237Z INFO:     192.88.180.113:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:15:37.859926906Z INFO:     178.156.189.113:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T17:19:16.575470894Z ==> Detected service running on port 10000
+2026-12-18T17:19:16.678883123Z ==> Docs on specifying a port: https://render.com/docs/web-services#port-binding
+2026-12-18T17:19:28.08255837Z ==> Deploying...
+2026-12-18T17:19:28.160383795Z ==> Setting WEB_CONCURRENCY=1 by default, based on available CPUs in the instance
+2026-12-18T17:19:33.491539313Z ==> Running 'uvicorn main:app --host 0.0.0.0 --port $PORT'
+2026-12-18T17:19:43.783344503Z INFO:     Started server process [48]
+2026-12-18T17:19:43.783367675Z INFO:     Waiting for application startup.
+2026-12-18T17:19:43.790374187Z INFO:telegram-online:Connecting to Telegram...
+2026-12-18T17:19:43.790393068Z INFO:telethon.network.mtprotosender:Connecting to 149.154.175.59:443/TcpFull...
+2026-12-18T17:19:43.790395748Z INFO:     Application startup complete.
+2026-12-18T17:19:43.894121494Z INFO:telethon.network.mtprotosender:Connection to 149.154.175.59:443/TcpFull complete!
+2026-12-18T17:19:43.916920733Z INFO:     Uvicorn running on http://0.0.0.0:10000 (Press CTRL+C to quit)
+2026-12-18T17:19:44.347341857Z INFO:telegram-online:Telegram client connected.
+2026-12-18T17:19:44.550408767Z INFO:     127.0.0.1:57216 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T17:19:45.156776513Z INFO:     Shutting down
+2026-12-18T17:19:45.256847404Z INFO:     Waiting for application shutdown.
+2026-12-18T17:19:45.257046626Z INFO:     Application shutdown complete.
+2026-12-18T17:19:45.257123321Z INFO:     Finished server process [48]
+2026-12-18T17:19:45.69277505Z ==> Your service is live 🎉
+2026-12-18T17:19:45.758604001Z INFO:     35.233.144.17:0 - "GET / HTTP/1.1" 200 OK
+2026-12-18T17:19:45.83250311Z ==> 
+2026-12-18T17:19:45.836986212Z ==> ///////////////////////////////////////////////////////////
+2026-12-18T17:19:45.841414741Z ==> 
+2026-12-18T17:19:45.846089567Z ==> Available at your primary URL https://telegram-online-24-7.onrender.com
+2026-12-18T17:19:45.851680368Z ==> 
+2026-12-18T17:19:45.85959405Z ==> ///////////////////////////////////////////////////////////
+2026-12-18T17:20:07.648365803Z INFO:telethon.client.updates:Got difference for channel 4252409996 updates
+2026-12-18T17:20:41.991128718Z INFO:     54.167.223.174:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+2026-12-18T17:20:49.354604851Z INFO:telethon.client.updates:Got difference for channel 4252409996 updates
+2026-12-18T17:21:07.275450266Z INFO:telethon.client.updates:Got difference for channel 2175347648 updates
